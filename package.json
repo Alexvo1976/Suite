@@ -1,0 +1,16 @@
+{
+  "name": "skybox-share-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicación MERN para socios de un sky box: liberar y reclamar asientos y parqueaderos por partido.",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "seed": "npm run seed --prefix server",
+    "start": "npm run start --prefix server",
+    "import:liga-manual": "npm run import:liga-manual --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
